@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Proyecto TIC's - Milagros & Rossy</title>
+    <style>
+        /* Diseño moderno con colores de videojuegos */
+        body { font-family: 'Segoe UI', Arial, sans-serif; line-height: 1.6; background-color: #0d0d0d; color: #f0f0f0; margin: 0; padding: 0; }
+        header { background: linear-gradient(90deg, #ff4655, #290000); color: white; padding: 40px; text-align: center; border-bottom: 4px solid #fff; }
+        main { max-width: 900px; margin: 20px auto; background: #1a1a1a; padding: 30px; border-radius: 15px; box-shadow: 0 0 30px rgba(255, 70, 85, 0.3); }
+        h1, h2, h3 { color: #ff4655; text-transform: uppercase; }
+        
+        /* Estilos de las Tablas */
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; background: #222; }
+        th, td { border: 1px solid #444; padding: 12px; text-align: left; }
+        th { background-color: #ff4655; color: white; text-align: center; }
+        
+        /* Multimedia */
+        .img-centro { display: block; margin: 20px auto; border-radius: 10px; border: 2px solid #ff4655; max-width: 100%; height: auto; }
+        .video-web { width: 100%; height: 400px; border-radius: 10px; border: 1px solid #ff4655; margin: 20px 0; }
+
+        /* CONTENEDOR DE BOTONES DE TIKTOK */
+        .flex-botones { display: flex; justify-content: space-around; gap: 15px; flex-wrap: wrap; margin-top: 30px; }
+        .boton-tiktok {
+            background-color: #00f2ea; /* Color TikTok Cyan */
+            color: #000;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 50px;
+            font-size: 1.1em;
+            box-shadow: 4px 4px 0px #ff0050; /* Sombra TikTok Roja */
+            transition: 0.3s;
+            text-align: center;
+        }
+        .boton-tiktok:hover { transform: translateY(-5px); background-color: #fff; box-shadow: 6px 6px 0px #ff0050; }
+
+        footer { text-align: center; padding: 30px; background: #000; color: #666; font-size: 0.9em; margin-top: 40px; }
+        .info-personal { background: #262626; padding: 15px; border-radius: 8px; margin-bottom: 20px; border-left: 5px solid #00f2ea; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Materia: TIC's</h1>
+        <p>Submódulo 1: Páginas Web</p>
+    </header>
+
+    <main>
+        <h2>Presentación de las Desarrolladoras</h2>
+        <p>Esta página web ha sido diseñada para mostrar nuestros pasatiempos favoritos: los videojuegos móviles y la música.</p>
+        
+        <img src="https://images.unsplash.com/photo-1614680376593-902f74cf0d41?auto=format&fit=crop&w=500&q=80" alt="Música y Gaming" class="img-centro">
+
+        <hr>
+
+        <div class="info-personal">
+            <h3>Integrante 1: Milagros Crystal Espinosa Nuñez</h3>
+            <p><strong>Edad:</strong> 17 años | <strong>Nacimiento:</strong> 08 de agosto de 2008</p>
+            <p><strong>Estatura:</strong> 1.50 m | <strong>Pasatiempo:</strong> Jugar Pokémon Unite y oír música.</p>
+        </div>
+        <table>
+            <tr><th>#</th><th>Top 5 Canciones - Milagros</th></tr>
+            <tr><td>1</td><td>Acróstico</td></tr>
+            <tr><td>2</td><td>Todo de ti</td></tr>
+            <tr><td>3</td><td>Te esperaba</td></tr>
+            <tr><td>4</td><td>Recuérdame</td></tr>
+            <tr><td>5</td><td>Lalala</td></tr>
+        </table>
+
+        <hr>
+
+        <div class="info-personal" style="border-left-color: #ff0050;">
+            <h3>Integrante 2: Rossy Michell De león Hernández</h3>
+            <p><strong>Edad:</strong> 19 años | <strong>Nacimiento:</strong> 10 de febrero de 2008</p>
+            <p><strong>Estatura:</strong> 1.51 m | <strong>Pasatiempo:</strong> Jugar Free Fire y escuchar música.</p>
+        </div>
+        <table>
+            <tr><th>#</th><th>Top 5 Canciones - Rossy</th></tr>
+            <tr><td>1</td><td>Si eres tú</td></tr>
+            <tr><td>2</td><td>Amor</td></tr>
+            <tr><td>3</td><td>Ya borracho</td></tr>
+            <tr><td>4</td><td>Cinnamon girl</td></tr>
+            <tr><td>5</td><td>Say yes to heaven</td></tr>
+        </table>
+
+        <hr>
+
+        <h3>Video Destacado del Mes</h3>
+        <iframe class="video-web" src="https://www.youtube.com/embed/SOf-oDCOm94" frameborder="0" allowfullscreen></iframe>
+
+        <hr>
+
+        <div style="text-align: center;">
+            <h3>¡Visita nuestros Saludos!</h3>
+            <p>Haz clic en cada botón para abrir nuestros videos de presentación en TikTok:</p>
+            
+            <div class="flex-botones">
+                <a href="https://vt.tiktok.com/ZSudapYre/" target="_blank" class="boton-tiktok">
+                    Saludo Milagros 🎬
+                </a>
+
+                <a href="https://vt.tiktok.com/ZSuda9y1y/" target="_blank" class="boton-tiktok">
+                    Saludo Rossy 🎬
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Submódulo 1: Páginas Web | TIC's</p>
+        <p>Milagros Espinosa & Rossy De León © 2026</p>
+    </footer>
+
+</body>
+</html>
